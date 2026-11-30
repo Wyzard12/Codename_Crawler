@@ -6305,3 +6305,443 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.11.30-13.57.22:269][744]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.11.30-13.57.29:655][778]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3CF9DD594CDCE8212330D48AADD93B48 (145.101.192.85:60352)
 [2026.11.30-13.57.31:599][784]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 24E6A8994CC27B4F97BA8DA0115F1E64 (145.101.224.183:62590)
+[2026.11.30-13.57.44:812][823]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 24E6A8994CC27B4F97BA8DA0115F1E64 (145.101.224.183:62590)
+[2026.11.30-13.57.47:731][831]LogUObjectHash: Compacting FUObjectHashTables data took   2.74ms
+[2026.11.30-13.57.47:760][831]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/ProjectCrawler/Levels/Lvl_SideScrolling/2/K1/78V1X7RRYELJ7URZNBU745_Auto3
+[2026.11.30-13.57.47:760][831]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/78V1X7RRYELJ7URZNBU745_Auto3238846BF4E621E64B1092B93B3983BF8.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/Autosaves/Game/__ExternalActors__/ProjectCrawler/Levels/Lvl_SideScrolling/2/K1/78V1X7RRYELJ7URZNBU745_Auto3.uasset'
+[2026.11.30-13.57.47:761][831]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ProjectCrawler/Levels/Lvl_SideScrolling' took 0.116
+[2026.11.30-13.57.47:761][831]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.116
+[2026.11.30-13.58.07:851][892]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 24E6A8994CC27B4F97BA8DA0115F1E64 (145.101.224.183:62590)
+[2026.11.30-13.58.36:528][978]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5527.198242
+[2026.11.30-13.58.37:528][981]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-13.58.37:528][981]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5527.865234, Update Interval: 335.787231
+[2026.11.30-13.58.59:463][ 47]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node C3C0C0F648F2A8769D4C87A3521778C8 (145.101.197.104:64917)
+[2026.11.30-13.59.00:487][ 50]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5586E92B41E8CF69A5F0D1BEB28EB4D6 (145.101.197.104:61768)
+[2026.11.30-14.00.07:559][ 67]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node D2C9AE7140C167B711C06CBDDC2A0819 (127.0.0.1:56820)
+[2026.11.30-14.00.07:983][ 67]LogEOSSDK: Warning: LogEOSMessaging: Epic Connect Messaging: Received Stomp Connection Closed Message. Reason=[]
+[2026.11.30-14.00.07:983][ 67]LogEOSSDK: Warning: LogEOSMessaging: Epic Connect Messaging: Retry Count: [0], Trying reconnection again in [0.00] seconds.
+[2026.11.30-14.00.08:027][ 68]LogEOSSDK: LogEOSMessaging: EpicConnectMessagingClient::CreateStompClient Creating Stomp Client with CorrelationId = EOS-3ivFZSlaGEarzk7Dfw7jXQ-EgFTQ_NxNkSOSVYINkSOSw
+[2026.11.30-14.00.08:321][ 69]LogEOSShared: FEOSSDKManager::OnNetworkConnectionStatusChanged [Online] -> [Disabled]
+[2026.11.30-14.00.08:322][ 69]LogEOSSDK: LogEOS: SetNetworkStatus - OldStatus: EOS_NS_Online, NewStatus: EOS_NS_Disabled
+[2026.11.30-14.00.08:788][ 69]LogHttp: Warning: 000001EDF96E7E00: request failed, libcurl error: 6 (Could not resolve hostname)
+[2026.11.30-14.00.08:788][ 69]LogHttp: Warning: 000001EDF96E7E00: libcurl info message cache 0 (Connection 1 seems to be dead)
+[2026.11.30-14.00.08:788][ 69]LogHttp: Warning: 000001EDF96E7E00: libcurl info message cache 1 (shutting down connection #1)
+[2026.11.30-14.00.08:788][ 69]LogHttp: Warning: 000001EDF96E7E00: libcurl info message cache 2 (Could not resolve host: datarouter.ol.epicgames.com)
+[2026.11.30-14.00.08:788][ 69]LogHttp: Warning: 000001EDF96E7E00: libcurl info message cache 3 (shutting down connection #3)
+[2026.11.30-14.00.08:788][ 69]LogHttp: Warning: 000001EDF96E7E00 POST https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BF0DFD8BD-4076-17EE-65B9-0C8FAFFD5826%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.4-58902052%2B%2B%2BUE5%2BRelease-5.8&UserID=ebe9a42c5fee44f7a798be38083a1386%7C5f985cd2db264fa3811c83f538b10c59%7C9da66186-4add-4077-84e8-0575145b8816&AppEnvironment=datacollector-binary&UploadType=eteventstream completed with reason 'ConnectionError' after 0.05s
+[2026.11.30-14.00.08:788][ 69]LogEOSSDK: LogEOSMessaging: EpicConnectMessagingClient::CreateStompClient Creating Stomp Client with CorrelationId = EOS-3ivFZSlaGEarzk7Dfw7jXQ-LCiaH0NLHUqb94KdabTySg
+[2026.11.30-14.00.08:788][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: invalid HTTP response code received. URL: https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B38BA80BB-4A34-38B9-778E-2894B22F1FA7%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.19.2.1-58105819%20-%20%2B%2BEOSSDK%2BRelease-1.19.2.1&UserID=&AppEnvironment=Production&UploadType=sdkevents, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.11.30-14.00.08:788][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.11.30-14.00.08:788][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: libcurl info message cache 0 (Connection 0 seems to be dead)
+[2026.11.30-14.00.08:788][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: libcurl info message cache 1 (Closing connection)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: libcurl info message cache 2 (schannel: shutting down SSL/TLS connection with api.epicgames.dev port 443)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: libcurl info message cache 3 (Send failure: Connection was reset)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: libcurl info message cache 4 (schannel: failed to send close msg: Failed sending data to the peer (bytes written: -1))
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: libcurl info message cache 5 (Could not resolve host: api.epicgames.dev)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C41800: libcurl info message cache 6 (Closing connection)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C40600: invalid HTTP response code received. URL: https://api.epicgames.dev/epic/oauth/v2/tokenInfo, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C40600: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C40600: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: 000001EE13C40600: libcurl info message cache 1 (Closing connection)
+[2026.11.30-14.00.08:789][ 69]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B38BA80BB-4A34-38B9-778E-2894B22F1FA7%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.19.2.1-58105819%20-%20%2B%2BEOSSDK%2BRelease-1.19.2.1&UserID=&AppEnvironment=Production&UploadType=sdkevents
+[2026.11.30-14.00.12:552][ 80]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node BEF16FD14E2474457ABEE986E735F5F9 (145.101.220.185:50247)
+[2026.11.30-14.00.12:553][ 80]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 49F8B8D344D6FC28A6930182F8B14038 (145.101.158.5:55512)
+[2026.11.30-14.00.12:553][ 80]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node DA62323A4C6B3A5037744E832A4ADD14 (145.101.154.3:65415)
+[2026.11.30-14.00.14:757][ 87]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FF7F45F14A3B018D42C5A992EF21BBDA (145.101.198.139:62883)
+[2026.11.30-14.00.14:757][ 87]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node BFA9506A44FE3E46113A268C0BFEED46 (145.101.210.118:55088)
+[2026.11.30-14.00.14:757][ 87]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AD4CF5B84A6D680F51155289018FF007 (145.101.209.131:61929)
+[2026.11.30-14.00.14:757][ 87]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2EEE01964F9EE6A59FF67DB9CAE18C52 (145.101.223.218:62304)
+[2026.11.30-14.00.14:757][ 87]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node C3D063B74C5284F753EFBCA377067F0B (145.101.251.75:51309)
+[2026.11.30-14.00.16:703][ 93]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8D33AF2141524D0BD241089027D5C325 (145.101.227.110:56074)
+[2026.11.30-14.00.16:907][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39291B374BDF8860E2C9F4921247662B (145.101.214.147:53690)
+[2026.11.30-14.00.16:907][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3E2E312042322C57DEFB11B16F4EA633 (145.101.247.86:54829)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5AF6462049BC3A799DA98D9B6E22FB3F (145.101.245.251:58749)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0C8828154F61CF7F89DEC596C49E8A90 (145.101.247.81:57410)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node EB34E19C4B286DB8D14804A4A39B3870 (145.101.215.247:57750)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39954DCF4C201338AA0BD6BDF776408B (145.101.195.46:50988)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 785348D6447E3CF6694D4BBA263738F0 (145.101.224.31:55686)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 74F653C9425E45D29B3ACDA7E4035307 (145.101.246.35:64477)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 69C93528465A3EB18496FDA3A3225FE2 (145.101.248.108:57424)
+[2026.11.30-14.00.17:013][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node ACD2F09A4A6435BE969E1CB52C8C6325 (145.101.253.147:55136)
+[2026.11.30-14.00.17:110][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 24E6A8994CC27B4F97BA8DA0115F1E64 (145.101.224.183:62590)
+[2026.11.30-14.00.17:110][ 94]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 925930F9494AEAAFE780F69443A19E59 (145.101.254.18:50130)
+[2026.11.30-14.00.17:525][ 95]LogAudioMixer: Display: Attempt to swap audio render device to new device: '[System Default]', because: 'AudioMixerPlatformInterface. Timeout waiting for h/w.', force=1
+[2026.11.30-14.00.17:525][ 95]LogAudioMixer: Warning: AudioMixerPlatformInterface Timeout [ 5 Seconds] waiting for h/w. InstanceID=1
+[2026.11.30-14.00.17:531][ 95]LogAudioMixer: Display: FAudioMixerWasapi::PreDeviceSwap - Starting swap to [[System Default]]
+[2026.11.30-14.00.17:531][ 95]LogAudioMixer: Display: FAudioMixerWasapi::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2026.11.30-14.00.17:531][ 95]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - Start. Because=AudioMixerPlatformInterface. Timeout waiting for h/w.
+[2026.11.30-14.00.17:531][ 95]LogAudioMixerWasapi: Display: FAudioMixerWasapiRunnable::Stop render stream reported 7 timeouts
+[2026.11.30-14.00.17:537][ 95]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully shut down previous device manager
+[2026.11.30-14.00.17:539][ 95]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.30-14.00.17:548][ 95]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.30-14.00.17:548][ 95]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.30-14.00.17:548][ 95]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully completed device swap
+[2026.11.30-14.04.59:493][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node C0C60F2C4405525FA8449689EED908F2 (145.101.247.19:62875)
+[2026.11.30-14.04.59:493][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1DB7A43143CA650B5A69EC989343900A (145.101.240.252:63212)
+[2026.11.30-14.04.59:493][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8D33AF2141524D0BD241089027D5C325 (145.101.227.110:56074)
+[2026.11.30-14.04.59:493][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B52A206D48BC2BAD4B52BC8D554A701B (145.101.200.123:63564)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node BFA9506A44FE3E46113A268C0BFEED46 (145.101.210.118:55088)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0258770F4EBC1F05CFDC9BA7A945B7C4 (145.101.194.71:61380)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 487248044EE4610EC96170BEF87849F4 (145.101.244.225:50185)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2BBB527F4C93B5D2F7E0CDA20CDB9F5A (145.101.208.27:52604)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 7AB82EFE4D1402CA33D7A4AE8777B9F8 (145.101.193.124:55665)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0C8828154F61CF7F89DEC596C49E8A90 (145.101.247.81:57410)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3E2E312042322C57DEFB11B16F4EA633 (145.101.247.86:54829)
+[2026.11.30-14.04.59:494][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 016FA9BD4FCFC8E6829CF896F652F8CF (145.101.199.229:55365)
+[2026.11.30-14.04.59:495][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 6F797964422A8BCF41D92CA2CECACF9E (145.101.242.213:55933)
+[2026.11.30-14.04.59:495][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5B649BCA4EB171F24302DF99C222F217 (145.101.158.5:57538)
+[2026.11.30-14.04.59:495][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0CA969274AB5A1C5EB4F1A8DF98E461C (145.101.208.92:62589)
+[2026.11.30-14.04.59:496][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 74F653C9425E45D29B3ACDA7E4035307 (145.101.246.35:64477)
+[2026.11.30-14.04.59:496][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5AF6462049BC3A799DA98D9B6E22FB3F (145.101.245.251:58749)
+[2026.11.30-14.04.59:497][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0F7ADBC449B1CCD782C4408498915D78 (145.101.206.21:52330)
+[2026.11.30-14.04.59:497][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4E8E325B420143255EE0F0AA778FC8C1 (145.101.230.116:53599)
+[2026.11.30-14.04.59:497][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1A1B2238418B3D39A10DE4B2BEA038E8 (145.101.225.155:55572)
+[2026.11.30-14.04.59:498][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2A2870BA4201E00530A6C6B17ACCABB3 (145.101.196.94:54286)
+[2026.11.30-14.04.59:498][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4D711A0E459F20E80510A59CBB5B48E4 (145.101.215.21:55901)
+[2026.11.30-14.04.59:498][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 297C0B184BE72F537B58B7AD859C4A0B (145.101.208.213:58035)
+[2026.11.30-14.04.59:498][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E969F039422917848747DEBED81C36AA (145.101.244.236:54074)
+[2026.11.30-14.04.59:498][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 23D441834FB7B28878C32DB4E16A0AD7 (145.101.195.176:59383)
+[2026.11.30-14.04.59:498][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3EC83080422947F41710AFA63FCD00C4 (145.101.231.91:62660)
+[2026.11.30-14.04.59:498][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E3E6CA9E4BEBE4AE868CAEB3A278F81E (145.101.241.109:64715)
+[2026.11.30-14.04.59:499][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node CCF319664AEDD7B94172EE9E0046390C (145.101.245.154:64022)
+[2026.11.30-14.04.59:499][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 36B42AAB426E8D6BEF0ECA9729E87989 (145.101.197.138:58496)
+[2026.11.30-14.04.59:499][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8F94B059410AF868A286CD9CBA960EFC (145.101.203.249:49775)
+[2026.11.30-14.04.59:499][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 24AD5F3A4E259165F407FAA54ABD8FAF (145.101.243.231:49932)
+[2026.11.30-14.04.59:499][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A204195B4C99AE97B911D1BD1AF2B923 (145.101.208.112:58011)
+[2026.11.30-14.04.59:499][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5C144C354D8FE2173E250D9722164860 (145.101.235.14:57519)
+[2026.11.30-14.04.59:500][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3D9AF4BF4E509CAAD545658709BCD4C0 (145.101.198.182:64394)
+[2026.11.30-14.04.59:500][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B0F86B9C4158DD732579AEA53F7950A7 (145.101.228.195:49435)
+[2026.11.30-14.04.59:500][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 984855B84A5569EC6C21289381C0D5D2 (145.101.230.2:60304)
+[2026.11.30-14.04.59:500][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1AAE92F649272655FFB68D993BF4D226 (145.101.208.112:50444)
+[2026.11.30-14.04.59:500][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node C3D063B74C5284F753EFBCA377067F0B (145.101.251.75:51309)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8FB45583431397B0BF8C99BE16947EA6 (145.101.229.249:64109)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 411A92BF4CC421E6E334FFA598E0CAAE (145.101.209.131:58468)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B3C633904305357DCABAC890940CAA89 (145.101.197.201:62884)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AAF643A744D45581DFF0FDB537878FDD (145.101.240.252:63821)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node D239360C4B4FACC610A331BC0DE6CC60 (145.101.212.24:57571)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 20F7F33A455ABE8E84850B9FA58AC79D (145.101.210.217:57255)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 6F4CA52D480BD3EA18195C850E91E873 (145.101.230.124:52493)
+[2026.11.30-14.04.59:501][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 61D8D83C4DE3C0F7098CCBB63C22D64E (145.101.198.182:58746)
+[2026.11.30-14.04.59:502][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 147677464B13993C7584AC83CC7F888A (145.101.200.123:54128)
+[2026.11.30-14.04.59:502][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node BC17A9CB4C9A758B1596B5A15EC8CA28 (145.101.240.129:56846)
+[2026.11.30-14.04.59:502][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5E25879242B5722ABF8C2DA030BB1DF0 (145.101.192.83:52857)
+[2026.11.30-14.04.59:502][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FF7F45F14A3B018D42C5A992EF21BBDA (145.101.198.139:62883)
+[2026.11.30-14.04.59:503][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 69C93528465A3EB18496FDA3A3225FE2 (145.101.248.108:57424)
+[2026.11.30-14.04.59:503][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 422D1FF547D4EBDDB2CBD7AE5D93CBBC (145.101.154.3:64142)
+[2026.11.30-14.04.59:503][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FFAD085F4613F71FFCADBFB1020E2DB6 (145.101.220.185:51615)
+[2026.11.30-14.04.59:503][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 021C249646081EE5570A62BABE62745E (145.101.253.147:52697)
+[2026.11.30-14.04.59:503][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E19BFF454E33699246F45C89A3DF8DB0 (145.101.208.27:58546)
+[2026.11.30-14.04.59:504][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E4E39101493CFC455C7B9FB259E2CC42 (145.101.230.124:53058)
+[2026.11.30-14.04.59:504][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5D15B20541954037777ED5ADBFC13902 (145.101.210.191:58772)
+[2026.11.30-14.04.59:504][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 925930F9494AEAAFE780F69443A19E59 (145.101.254.18:50130)
+[2026.11.30-14.04.59:504][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node EB34E19C4B286DB8D14804A4A39B3870 (145.101.215.247:57750)
+[2026.11.30-14.04.59:504][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39954DCF4C201338AA0BD6BDF776408B (145.101.195.46:50988)
+[2026.11.30-14.04.59:505][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3557236E4D9744BEF913DB9EA1D632D6 (145.101.251.75:63428)
+[2026.11.30-14.04.59:505][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 36270BC3438340DCF02CAE9E17995DF2 (145.101.194.118:60059)
+[2026.11.30-14.04.59:505][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node ACD2F09A4A6435BE969E1CB52C8C6325 (145.101.253.147:55136)
+[2026.11.30-14.04.59:505][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 73BAF3164E925AEEA0FB4EA10D0FA814 (145.101.249.31:50265)
+[2026.11.30-14.04.59:505][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 785348D6447E3CF6694D4BBA263738F0 (145.101.224.31:55686)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2EEE01964F9EE6A59FF67DB9CAE18C52 (145.101.223.218:62304)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B630EF0743770029A2382C8B24FD132F (145.101.202.145:52863)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 38EAF30040B80FD263DA94AD3331CBDE (145.101.223.218:63022)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AA7FE3BA4D5E618CB386918199C81B8B (145.101.212.247:57970)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 44C903FB457E316DB46791975794C927 (145.101.210.218:62297)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 34BA66EE43BCBBA88261299B7486245F (145.101.210.218:54797)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E427E3D048E93B51107E4396C66B1C40 (145.101.194.71:50063)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node F1C2CF6F4EFFA977C512A29D78B26A78 (145.101.248.121:50226)
+[2026.11.30-14.04.59:506][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node F8FFF7354D2DBB9819FA11BF60D41F3F (145.101.222.137:53696)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AD4CF5B84A6D680F51155289018FF007 (145.101.209.131:61929)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5E8EC611489BF7CE7B1C53B0F4E48082 (145.101.228.252:55520)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39291B374BDF8860E2C9F4921247662B (145.101.214.147:53690)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 48250EF04272F9154A1786B8F51B8DC9 (145.101.220.185:54767)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node EFA72F5E427246AAF43B24990B87C4A6 (145.101.224.19:50068)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A576D12B4A7C91219BBA349392BE3775 (145.101.210.0:59775)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node D2C9AE7140C167B711C06CBDDC2A0819 (127.0.0.1:56820)
+[2026.11.30-14.04.59:507][ 96]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FC4BE57E49836C63A126C4ABE31F2985 (145.101.206.77:62381)
+[2026.11.30-14.05.00:617][ 96]LogAudioMixer: Display: SignalStopGeneratingAudio() called, InstanceID=1
+[2026.11.30-14.05.00:686][ 97]LogAudioMixer: Display: FAudioMixerWasapi::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{30219bfd-34be-4f5f-952c-4f514a210baf}, Name=Speakers (Realtek(R) Audio)), Reason=AudioMixerPlatformInterface. Timeout waiting for h/w., InstanceID=1, DurationMS=16.82
+[2026.11.30-14.05.00:688][ 97]LogAudioMixer: Display: FAudioMixerPlatformSwappable::ResumePlaybackOnNewDevice - resuming audio on new device: 'Speakers (Realtek(R) Audio)'
+[2026.11.30-14.05.00:688][ 97]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.11.30-14.05.00:710][ 97]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.11.30-14.05.00:778][ 97]LogHttp: Warning: 000001EDF96EE000: request failed, libcurl error: 6 (Could not resolve hostname)
+[2026.11.30-14.05.00:779][ 97]LogHttp: Warning: 000001EDF96EE000: libcurl info message cache 0 (Could not resolve host: datarouter.ol.epicgames.com)
+[2026.11.30-14.05.00:779][ 97]LogHttp: Warning: 000001EDF96EE000: libcurl info message cache 1 (shutting down connection #4)
+[2026.11.30-14.05.00:779][ 97]LogHttp: Warning: 000001EDF96EE000 POST https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BF0DFD8BD-4076-17EE-65B9-0C8FAFFD5826%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.4-58902052%2B%2B%2BUE5%2BRelease-5.8&UserID=ebe9a42c5fee44f7a798be38083a1386%7C5f985cd2db264fa3811c83f538b10c59%7C9da66186-4add-4077-84e8-0575145b8816&AppEnvironment=datacollector-binary&UploadType=eteventstream completed with reason 'ConnectionError' after 0.08s
+[2026.11.30-14.05.04:498][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 88488F584D47E11A41E3A59788B58787 (145.101.251.39:54521)
+[2026.11.30-14.05.04:498][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B630EF0743770029A2382C8B24FD132F (145.101.202.145:52863)
+[2026.11.30-14.05.04:498][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8D33AF2141524D0BD241089027D5C325 (145.101.227.110:56074)
+[2026.11.30-14.05.04:498][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 34BA66EE43BCBBA88261299B7486245F (145.101.210.218:54797)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 6589E04249967627CDFF0E913330652A (145.101.215.21:61418)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1DB7A43143CA650B5A69EC989343900A (145.101.240.252:63212)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node F8FFF7354D2DBB9819FA11BF60D41F3F (145.101.222.137:53696)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8F94B059410AF868A286CD9CBA960EFC (145.101.203.249:49775)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 727AE6CB43FBD8717CEF51AF0350A162 (145.101.196.94:57101)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node EFA72F5E427246AAF43B24990B87C4A6 (145.101.224.19:50068)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AD4CF5B84A6D680F51155289018FF007 (145.101.209.131:61929)
+[2026.11.30-14.05.04:508][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FF7F45F14A3B018D42C5A992EF21BBDA (145.101.198.139:62883)
+[2026.11.30-14.05.04:518][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 36270BC3438340DCF02CAE9E17995DF2 (145.101.194.118:60059)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B0F86B9C4158DD732579AEA53F7950A7 (145.101.228.195:49435)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E19BFF454E33699246F45C89A3DF8DB0 (145.101.208.27:58546)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39954DCF4C201338AA0BD6BDF776408B (145.101.195.46:50988)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3557236E4D9744BEF913DB9EA1D632D6 (145.101.251.75:63428)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 785348D6447E3CF6694D4BBA263738F0 (145.101.224.31:55686)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3E2E312042322C57DEFB11B16F4EA633 (145.101.247.86:54829)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A204195B4C99AE97B911D1BD1AF2B923 (145.101.208.112:58011)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AA7FE3BA4D5E618CB386918199C81B8B (145.101.212.247:57970)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 24AD5F3A4E259165F407FAA54ABD8FAF (145.101.243.231:49932)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39291B374BDF8860E2C9F4921247662B (145.101.214.147:53690)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A576D12B4A7C91219BBA349392BE3775 (145.101.210.0:59775)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 984855B84A5569EC6C21289381C0D5D2 (145.101.230.2:60304)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E969F039422917848747DEBED81C36AA (145.101.244.236:54074)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 61D8D83C4DE3C0F7098CCBB63C22D64E (145.101.198.182:58746)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node C0C60F2C4405525FA8449689EED908F2 (145.101.247.19:62875)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 016FA9BD4FCFC8E6829CF896F652F8CF (145.101.199.229:55365)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0F7ADBC449B1CCD782C4408498915D78 (145.101.206.21:52330)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 411A92BF4CC421E6E334FFA598E0CAAE (145.101.209.131:58468)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5D15B20541954037777ED5ADBFC13902 (145.101.210.191:58772)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 73BAF3164E925AEEA0FB4EA10D0FA814 (145.101.249.31:50265)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AAF643A744D45581DFF0FDB537878FDD (145.101.240.252:63821)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node BC17A9CB4C9A758B1596B5A15EC8CA28 (145.101.240.129:56846)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 20F7F33A455ABE8E84850B9FA58AC79D (145.101.210.217:57255)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1AAE92F649272655FFB68D993BF4D226 (145.101.208.112:50444)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1A1B2238418B3D39A10DE4B2BEA038E8 (145.101.225.155:55572)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 925930F9494AEAAFE780F69443A19E59 (145.101.254.18:50130)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node D239360C4B4FACC610A331BC0DE6CC60 (145.101.212.24:57571)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5AF6462049BC3A799DA98D9B6E22FB3F (145.101.245.251:58749)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4D711A0E459F20E80510A59CBB5B48E4 (145.101.215.21:55901)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 74F653C9425E45D29B3ACDA7E4035307 (145.101.246.35:64477)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node ACD2F09A4A6435BE969E1CB52C8C6325 (145.101.253.147:55136)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 69C93528465A3EB18496FDA3A3225FE2 (145.101.248.108:57424)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node EB34E19C4B286DB8D14804A4A39B3870 (145.101.215.247:57750)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 487248044EE4610EC96170BEF87849F4 (145.101.244.225:50185)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5E25879242B5722ABF8C2DA030BB1DF0 (145.101.192.83:52857)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3EC83080422947F41710AFA63FCD00C4 (145.101.231.91:62660)
+[2026.11.30-14.05.04:519][104]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E3E6CA9E4BEBE4AE868CAEB3A278F81E (145.101.241.109:64715)
+[2026.11.30-14.05.08:923][117]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 36B42AAB426E8D6BEF0ECA9729E87989 (145.101.197.138:58496)
+[2026.11.30-14.05.09:332][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2BBB527F4C93B5D2F7E0CDA20CDB9F5A (145.101.208.27:52604)
+[2026.11.30-14.05.09:332][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B3C633904305357DCABAC890940CAA89 (145.101.197.201:62884)
+[2026.11.30-14.05.09:524][119]LogAudioMixer: Display: Attempt to swap audio render device to new device: '[System Default]', because: 'AudioMixerPlatformInterface. Timeout waiting for h/w.', force=1
+[2026.11.30-14.05.09:524][119]LogAudioMixer: Warning: AudioMixerPlatformInterface Timeout [ 5 Seconds] waiting for h/w. InstanceID=1
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 124374F14952C182B18EAAB6F384D478 (145.101.213.135:64158)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node D2C9AE7140C167B711C06CBDDC2A0819 (127.0.0.1:56820)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 48250EF04272F9154A1786B8F51B8DC9 (145.101.220.185:54767)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 297C0B184BE72F537B58B7AD859C4A0B (145.101.208.213:58035)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 74F653C9425E45D29B3ACDA7E4035307 (145.101.246.35:64477)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39954DCF4C201338AA0BD6BDF776408B (145.101.195.46:50988)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node CCF319664AEDD7B94172EE9E0046390C (145.101.245.154:64022)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4D711A0E459F20E80510A59CBB5B48E4 (145.101.215.21:55901)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 39291B374BDF8860E2C9F4921247662B (145.101.214.147:53690)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 38EAF30040B80FD263DA94AD3331CBDE (145.101.223.218:63022)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 538E3320472F41EDE7A8B390B4F3D900 (145.101.241.67:55552)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 021C249646081EE5570A62BABE62745E (145.101.253.147:52697)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2BBB527F4C93B5D2F7E0CDA20CDB9F5A (145.101.208.27:52604)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E4E39101493CFC455C7B9FB259E2CC42 (145.101.230.124:53058)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0258770F4EBC1F05CFDC9BA7A945B7C4 (145.101.194.71:61380)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 147677464B13993C7584AC83CC7F888A (145.101.200.123:54128)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 6F797964422A8BCF41D92CA2CECACF9E (145.101.242.213:55933)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 69C93528465A3EB18496FDA3A3225FE2 (145.101.248.108:57424)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1DB7A43143CA650B5A69EC989343900A (145.101.240.252:63212)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2DB0F249475F56377E7954A3B665723A (145.101.245.109:63260)
+[2026.11.30-14.06.08:847][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5B649BCA4EB171F24302DF99C222F217 (145.101.158.5:57538)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node D750ED2F4F429E76F8A9C891191D7326 (145.101.198.139:55672)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A204195B4C99AE97B911D1BD1AF2B923 (145.101.208.112:58011)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AA7FE3BA4D5E618CB386918199C81B8B (145.101.212.247:57970)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2124D72C41053C8E35086FA9F19CC158 (145.101.241.67:62789)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B0F86B9C4158DD732579AEA53F7950A7 (145.101.228.195:49435)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node F873F1A94E1821FEBD3780B0F3DF365A (145.101.247.81:56130)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3557236E4D9744BEF913DB9EA1D632D6 (145.101.251.75:63428)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5C144C354D8FE2173E250D9722164860 (145.101.235.14:57519)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node AD4CF5B84A6D680F51155289018FF007 (145.101.209.131:61929)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E4F724DC45929334AB5C20857A4BC144 (145.101.196.94:60994)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8FB45583431397B0BF8C99BE16947EA6 (145.101.229.249:64109)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 785348D6447E3CF6694D4BBA263738F0 (145.101.224.31:55686)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8D33AF2141524D0BD241089027D5C325 (145.101.227.110:56074)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3E2E312042322C57DEFB11B16F4EA633 (145.101.247.86:54829)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 6F4CA52D480BD3EA18195C850E91E873 (145.101.230.124:52493)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 36270BC3438340DCF02CAE9E17995DF2 (145.101.194.118:60059)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 52C8A2FF43C8412087C1108DCF3C40BC (145.101.229.12:62602)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FFAD085F4613F71FFCADBFB1020E2DB6 (145.101.220.185:51615)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 016FA9BD4FCFC8E6829CF896F652F8CF (145.101.199.229:55365)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0F7ADBC449B1CCD782C4408498915D78 (145.101.206.21:52330)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3D9AF4BF4E509CAAD545658709BCD4C0 (145.101.198.182:64394)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5D15B20541954037777ED5ADBFC13902 (145.101.210.191:58772)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 984855B84A5569EC6C21289381C0D5D2 (145.101.230.2:60304)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 1AAE92F649272655FFB68D993BF4D226 (145.101.208.112:50444)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node C0C60F2C4405525FA8449689EED908F2 (145.101.247.19:62875)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3EC83080422947F41710AFA63FCD00C4 (145.101.231.91:62660)
+[2026.11.30-14.06.08:848][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0CA969274AB5A1C5EB4F1A8DF98E461C (145.101.208.92:62589)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B52A206D48BC2BAD4B52BC8D554A701B (145.101.200.123:63564)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node F1C2CF6F4EFFA977C512A29D78B26A78 (145.101.248.121:50226)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FC4BE57E49836C63A126C4ABE31F2985 (145.101.206.77:62381)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B3C633904305357DCABAC890940CAA89 (145.101.197.201:62884)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E3E6CA9E4BEBE4AE868CAEB3A278F81E (145.101.241.109:64715)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 7AB82EFE4D1402CA33D7A4AE8777B9F8 (145.101.193.124:55665)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 030246864FFE97E42FAF9A89B14A051A (145.101.197.227:64843)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node EFA72F5E427246AAF43B24990B87C4A6 (145.101.224.19:50068)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5AF6462049BC3A799DA98D9B6E22FB3F (145.101.245.251:58749)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 20F7F33A455ABE8E84850B9FA58AC79D (145.101.210.217:57255)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 61D8D83C4DE3C0F7098CCBB63C22D64E (145.101.198.182:58746)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E969F039422917848747DEBED81C36AA (145.101.244.236:54074)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5586E92B41E8CF69A5F0D1BEB28EB4D6 (145.101.197.104:61768)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 8F391F474A313D23E50A2F90D1A128A3 (145.101.213.135:58883)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 487248044EE4610EC96170BEF87849F4 (145.101.244.225:50185)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4E8E325B420143255EE0F0AA778FC8C1 (145.101.230.116:53599)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 23D441834FB7B28878C32DB4E16A0AD7 (145.101.195.176:59383)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node D239360C4B4FACC610A331BC0DE6CC60 (145.101.212.24:57571)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 44C903FB457E316DB46791975794C927 (145.101.210.218:62297)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 2EEE01964F9EE6A59FF67DB9CAE18C52 (145.101.223.218:62304)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 73937A344A1162C613AD178062C5AA36 (145.101.197.227:51122)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node EB34E19C4B286DB8D14804A4A39B3870 (145.101.215.247:57750)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node C3D063B74C5284F753EFBCA377067F0B (145.101.251.75:51309)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B630EF0743770029A2382C8B24FD132F (145.101.202.145:52863)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E427E3D048E93B51107E4396C66B1C40 (145.101.194.71:50063)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 44B7511E490B8981775DFEB404FA4632 (145.101.251.39:49666)
+[2026.11.30-14.06.08:849][119]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 422D1FF547D4EBDDB2CBD7AE5D93CBBC (145.101.154.3:64142)
+[2026.11.30-14.06.08:908][119]LogAudioMixer: Display: FAudioMixerWasapi::PreDeviceSwap - Starting swap to [[System Default]]
+[2026.11.30-14.06.08:908][119]LogAudioMixer: Display: FAudioMixerWasapi::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2026.11.30-14.06.08:908][119]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - Start. Because=AudioMixerPlatformInterface. Timeout waiting for h/w.
+[2026.11.30-14.06.08:908][119]LogAudioMixerWasapi: Display: FAudioMixerWasapiRunnable::Stop render stream reported 4 timeouts
+[2026.11.30-14.06.08:922][119]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5979.589844
+[2026.11.30-14.06.09:184][120]LogEOSShared: FEOSSDKManager::OnNetworkConnectionStatusChanged [Disabled] -> [Online]
+[2026.11.30-14.06.09:184][120]LogEOSSDK: LogEOS: SetNetworkStatus - OldStatus: EOS_NS_Disabled, NewStatus: EOS_NS_Online
+[2026.11.30-14.06.09:193][120]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/epic/oauth/v2/tokenInfo
+[2026.11.30-14.06.09:285][121]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully shut down previous device manager
+[2026.11.30-14.06.09:286][121]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.30-14.06.09:320][121]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.30-14.06.09:320][121]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.30-14.06.09:320][121]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully completed device swap
+[2026.11.30-14.06.09:518][121]LogAudioMixer: Display: SignalStopGeneratingAudio() called, InstanceID=1
+[2026.11.30-14.06.09:639][121]LogEOSSDK: Error: LogEOSAuth: Ignoring failed attempt to verify active authentication session due to an unexpected error. Error: EOS_OperationWillRetry UserId: 5f9...c59
+[2026.11.30-14.06.09:852][122]LogAudioMixer: Display: FAudioMixerWasapi::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{30219bfd-34be-4f5f-952c-4f514a210baf}, Name=Speakers (Realtek(R) Audio)), Reason=AudioMixerPlatformInterface. Timeout waiting for h/w., InstanceID=1, DurationMS=411.95
+[2026.11.30-14.06.09:852][122]LogAudioMixer: Display: FAudioMixerPlatformSwappable::ResumePlaybackOnNewDevice - resuming audio on new device: 'Speakers (Realtek(R) Audio)'
+[2026.11.30-14.06.09:853][122]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.11.30-14.06.09:856][122]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.11.30-14.06.09:889][122]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-14.06.09:889][122]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5980.306641, Update Interval: 321.350739
+[2026.11.30-14.06.10:524][125]LogEOSSDK: Warning: LogHttp: Retry 1 on https://api.epicgames.dev/epic/oauth/v2/tokenInfo
+[2026.11.30-14.06.11:189][126]LogEOSSDK: Warning: LogHttp: Success on https://api.epicgames.dev/epic/oauth/v2/tokenInfo
+[2026.11.30-14.06.40:328][257]LogUObjectHash: Compacting FUObjectHashTables data took   1.89ms
+[2026.11.30-14.06.41:671][257]LogSlate: Window 'Save Content' being destroyed
+[2026.11.30-14.06.41:689][257]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.30-14.06.41:824][257]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ProjectCrawler/Levels/Lvl_SideScrolling/2/K1/78V1X7RRYELJ7URZNBU745
+[2026.11.30-14.06.41:831][257]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ProjectCrawler/Levels/Lvl_SideScrolling/2/K1/78V1X7RRYELJ7URZNBU745
+[2026.11.30-14.06.41:831][257]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/78V1X7RRYELJ7URZNBU745C5A91F664C7F55AB678A779119FEBFCE.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Content/__ExternalActors__/ProjectCrawler/Levels/Lvl_SideScrolling/2/K1/78V1X7RRYELJ7URZNBU745.uasset'
+[2026.11.30-14.06.41:847][257]LogFileHelpers: InternalPromptForCheckoutAndSave took 158.021 ms (total: 7.18 sec)
+[2026.11.30-14.06.41:895][257]LogStall: Shutdown...
+[2026.11.30-14.06.41:901][257]LogStall: Shutdown complete.
+[2026.11.30-14.06.41:940][257]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.41:940][257]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:021][257]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.30-14.06.42:022][257]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:022][257]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:110][257]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.30-14.06.42:110][257]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:110][257]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:174][257]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.30-14.06.42:174][257]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:174][257]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:242][257]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:243][257]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:257][257]LogSlate: Window 'CodenameCrawler - Unreal Editor' being destroyed
+[2026.11.30-14.06.42:494][257]LogContentValidation: Enabled validators:
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.30-14.06.42:494][257]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.30-14.06.42:494][257]LogContentValidation: Display: Starting to validate 1 assets (1 associated objects such as actors)
+[2026.11.30-14.06.42:494][257]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.30-14.06.42:494][257]AssetCheck: /Game/ProjectCrawler/Levels/Lvl_SideScrolling Validating asset
+[2026.11.30-14.06.42:494][257]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.30-14.06.42:495][257]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.30-14.06.42:580][257]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2026.11.30-14.06.42:642][257]Cmd: QUIT_EDITOR
+[2026.11.30-14.06.42:642][257]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.11.30-14.06.42:644][257]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/SourceControl/UncontrolledChangelists.json
+[2026.11.30-14.06.42:651][258]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.11.30-14.06.42:652][258]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.11.30-14.06.42:652][258]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.11.30-14.06.42:659][258]LogChaos: UnregisterAsyncPhysicsTickActor BP_SimpleMovingPlatform_C_0 @ 0x1ec7781f000
+[2026.11.30-14.06.42:660][258]LogWorld: UWorld::CleanupWorld for Lvl_SideScrolling, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:660][258]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.30-14.06.42:660][258]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:660][258]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ProjectCrawler/Levels/Lvl_SideScrolling.Lvl_SideScrolling
+[2026.11.30-14.06.42:661][258]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.11.30-14.06.42:670][258]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.11.30-14.06.42:691][258]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.11.30-14.06.42:699][258]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:699][258]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:702][258]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:702][258]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:709][258]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:709][258]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:713][258]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:713][258]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:717][258]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-14.06.42:717][258]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-14.06.42:722][258]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.11.30-14.06.42:730][258]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.11.30-14.06.43:707][258]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.11.30-14.06.43:707][258]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.11.30-14.06.43:707][258]LogAudio: Display: Audio Device unregistered from world 'Lvl_SideScrolling'.
+[2026.11.30-14.06.43:707][258]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.11.30-14.06.43:707][258]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.11.30-14.06.43:715][258]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.30-14.06.43:727][258]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.11.30-14.06.43:727][258]LogAudio: Display: Audio Device Manager Shutdown
+[2026.11.30-14.06.43:824][258]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.11.30-14.06.43:824][258]LogExit: Preparing to exit.
+[2026.11.30-14.06.44:052][258]LogUObjectHash: Compacting FUObjectHashTables data took   1.95ms
+[2026.11.30-14.06.44:057][258]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.30-14.06.44:403][258]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.11.30-14.06.44:404][258]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 0 total binaries, 0 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.11.30-14.06.44:406][258]LogEditorDataStorage: Deinitializing
+[2026.11.30-14.06.44:408][258]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.11.30-14.06.44:408][258]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.11.30-14.06.44:408][258]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.11.30-14.06.44:408][258]LogEditorDataStorage: Resetting TEDS Core.
+[2026.11.30-14.06.44:410][258]LogEditorDataStorage: Reset TEDS Core.
+[2026.11.30-14.06.44:410][258]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.11.30-14.06.44:539][258]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.11.30-14.06.44:559][258]LogExit: Editor shut down
+[2026.11.30-14.06.44:564][258]LogExit: Transaction tracking system shut down
+[2026.11.30-14.06.44:682][258]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.11.30-14.06.44:683][258]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.11.30-14.06.44:688][258]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.11.30-14.06.44:688][258]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.11.30-14.06.44:816][258]LogExit: Object subsystem successfully closed.
+[2026.11.30-14.06.44:889][258]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.11.30-14.06.45:216][258]LogWebBrowser: Deleting browser for Url=https://www.fab.com/plugins/ue5/listings/ccb0540e-423a-4466-a9dc-5d4c4debe5b0.
+[2026.11.30-14.06.45:281][258]LogObjectProfiler: Shutdown
+[2026.11.30-14.06.45:281][258]LogMemoryProfiler: Shutdown
+[2026.11.30-14.06.45:281][258]LogNetworkingProfiler: Shutdown
+[2026.11.30-14.06.45:281][258]LogLoadingProfiler: Shutdown
+[2026.11.30-14.06.45:281][258]LogTimingProfiler: Shutdown
+[2026.11.30-14.06.45:281][258]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.11.30-14.06.45:281][258]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.11.30-14.06.45:281][258]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDCameraTracesExtension] ...
+[2026.11.30-14.06.45:281][258]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDParticleExtraDataExtension] ...
+[2026.11.30-14.06.45:281][258]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FPerformanceMetricsExtension] ...
+[2026.11.30-14.06.45:633][258]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.11.30-14.06.45:633][258]LogNFORDenoise: NFORDenoise function shutting down
+[2026.11.30-14.06.45:642][258]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 2 outstanding Http Requests:
+[2026.11.30-14.06.45:642][258]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BF0DFD8BD-4076-17EE-65B9-0C8FAFFD5826%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.4-58902052%2B%2B%2BUE5%2BRelease-5.8&UserID=ebe9a42c5fee44f7a798be38083a1386%7C5f985cd2db264fa3811c83f538b10c59%7C9da66186-4add-4077-84e8-0575145b8816&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.11.30-14.06.45:642][258]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BF0DFD8BD-4076-17EE-65B9-0C8FAFFD5826%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.4-58902052%2B%2B%2BUE5%2BRelease-5.8&UserID=ebe9a42c5fee44f7a798be38083a1386%7C5f985cd2db264fa3811c83f538b10c59%7C9da66186-4add-4077-84e8-0575145b8816&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.11.30-14.06.46:296][258]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.11.30-14.06.46:296][258]RenderDocPlugin: plugin has been unloaded.
+[2026.11.30-14.06.46:299][258]LogPakFile: Destroying PakPlatformFile
+[2026.11.30-14.06.46:863][258]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.11.30-14.06.46:922][258]LogExit: Exiting.
+[2026.11.30-14.06.46:943][258]Log file closed, 11/30/26 15:06:46
