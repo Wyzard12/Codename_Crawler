@@ -1,0 +1,31 @@
+[292:44328:1130/132500.096:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[292:41116:1130/132500.351:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[292:44328:1130/132500.467:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[31196:15052:1130/132502.104:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C8C5E4952D33E00C4E19CA9C47265B01 will be ignored
+[5168:17396:1130/132533.666:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(103,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4_int)
+
+[292:49832:1130/132533.677:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[292:44328:1130/132533.753:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[292:44328:1130/132533.754:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[292:44328:1130/132533.754:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[292:44328:1130/132533.754:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[292:44328:1130/132533.755:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[292:44328:1130/132533.755:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[292:44328:1130/132533.755:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[292:44328:1130/132533.755:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[5168:5820:1130/132533.761:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(136,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(138,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(174,1): warning X4000: use of potentially uninitialized variable (f_u_int_int_int)
+
+[5168:11224:1130/132534.205:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[5168:20632:1130/132534.261:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[292:44328:1130/132535.052:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[292:44328:1130/132535.052:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[5168:19004:1130/132607.994:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[14160:19468:1130/132608.011:ERROR:command_buffer_proxy_impl.cc(325)] GPU state invalid after WaitForGetOffsetInRange.
