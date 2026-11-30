@@ -2618,3 +2618,40 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.11.30-12.31.14:847][469]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/SourceControl/UncontrolledChangelists.json
 [2026.11.30-12.31.27:085][557]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 589AF408459AF59ED88BF78CE3428B37 (145.101.209.195:55237)
 [2026.11.30-12.31.38:862][593]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 52DABCBB4117F2548A075483339EE9E3 (145.101.248.121:51207)
+[2026.11.30-12.31.59:232][919]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 20F7F33A455ABE8E84850B9FA58AC79D (145.101.210.217:57255)
+[2026.11.30-12.32.07:866][409]LogDatasmithContent: Do not use the UDatasmithStaticMeshCADImportData to store CAD data as the class is now deprecated.
+[2026.11.30-12.32.07:881][409]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.30-12.32.07:881][409]LogFileHelpers: Saving Package: /Game/ProjectCrawler/Core/Weapons/BP_MasterWeapon
+[2026.11.30-12.32.07:881][409]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ProjectCrawler/Core/Weapons/BP_MasterWeapon] ([2] browsable assets)...
+[2026.11.30-12.32.07:881][409]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Core/Weapons/BP_MasterWeapon]
+[2026.11.30-12.32.07:889][409]LogSavePackage: Moving output files for package: /Game/ProjectCrawler/Core/Weapons/BP_MasterWeapon
+[2026.11.30-12.32.07:889][409]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/BP_MasterWeaponC2863C4843E564424C5609B216E13090.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Content/ProjectCrawler/Core/Weapons/BP_MasterWeapon.uasset'
+[2026.11.30-12.32.07:895][409]LogFileHelpers: InternalPromptForCheckoutAndSave took 14.408 ms (total: 400.464 ms)
+[2026.11.30-12.32.07:963][409]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2026.11.30-12.32.07:997][409]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2026.11.30-12.32.08:029][409]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.11.30-12.32.08:150][409]LogSlate: Prevented a slow task dialog from being summoned while a context menu was open
+[2026.11.30-12.32.08:150][409]LogContentValidation: Enabled validators:
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.30-12.32.08:150][409]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.30-12.32.08:150][409]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.11.30-12.32.08:150][409]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.30-12.32.08:150][409]AssetCheck: /Game/ProjectCrawler/Core/Weapons/BP_MasterWeapon Validating asset
+[2026.11.30-12.32.08:150][409]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.30-12.32.08:150][409]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.30-12.32.08:150][409]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.30-12.32.08:150][409]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.11.30-12.32.08:150][409]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.30-12.32.08:150][409]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.30-12.32.08:150][409]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.30-12.32.08:151][409]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.30-12.32.08:151][409]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.30-12.32.08:151][409]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.30-12.32.08:166][409]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/SourceControl/UncontrolledChangelists.json
