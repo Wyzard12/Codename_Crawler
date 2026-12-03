@@ -9547,3 +9547,34 @@ LogConfig: CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:32768]] deferred - d
 [2026.12.03-19.04.02:850][628]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
 [2026.12.03-19.04.02:871][628]LogUObjectHash: Compacting FUObjectHashTables data took   6.52ms
 [2026.12.03-19.04.03:003][629]LogPlayLevel: Display: Destroying online subsystem :Context_98
+[2026.12.03-19.04.28:772][781]LogUObjectHash: Compacting FUObjectHashTables data took   3.44ms
+[2026.12.03-19.04.28:778][781]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ProjectCrawler/Levels/Lvl_SideScrolling' took 0.087
+[2026.12.03-19.04.28:778][781]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE] ([1] browsable assets)...
+[2026.12.03-19.04.28:904][781]OBJ SavePackage:     Rendered thumbnail for [SkeletalMesh /Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE.StandingMeleeAttackBackhand_UE]
+[2026.12.03-19.04.28:904][781]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE]
+[2026.12.03-19.04.29:050][781]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE_Auto4
+[2026.12.03-19.04.29:051][781]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/StandingMeleeAttackBackhand_UE_A8E674DEA40CA3D55E2A094984E5536A1.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE_Auto4.uasset'
+[2026.12.03-19.04.29:058][781]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE_Anim] ([1] browsable assets)...
+[2026.12.03-19.04.29:083][781]OBJ SavePackage:     Rendered thumbnail for [AnimSequence /Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE_Anim.StandingMeleeAttackBackhand_UE_Anim]
+[2026.12.03-19.04.29:083][781]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE_Anim]
+[2026.12.03-19.04.29:134][781]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE_Anim_Auto4
+[2026.12.03-19.04.29:134][781]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/StandingMeleeAttackBackhand_UE_A187686324E96D8210519E3B06F7207D1.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StandingMeleeAttackBackhand_UE_Anim_Auto4.uasset'
+[2026.12.03-19.04.29:140][781]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE] ([1] browsable assets)...
+[2026.12.03-19.04.29:167][781]OBJ SavePackage:     Rendered thumbnail for [SkeletalMesh /Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE.StableSwordOutwardSlash_UE]
+[2026.12.03-19.04.29:167][781]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE]
+[2026.12.03-19.04.29:341][781]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE_Auto4
+[2026.12.03-19.04.29:341][781]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/StableSwordOutwardSlash_UE_Auto4218F226B4DDE04D9B4E3DA96227B1B28.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE_Auto4.uasset'
+[2026.12.03-19.04.29:349][781]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE_Anim] ([1] browsable assets)...
+[2026.12.03-19.04.29:377][781]OBJ SavePackage:     Rendered thumbnail for [AnimSequence /Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE_Anim.StableSwordOutwardSlash_UE_Anim]
+[2026.12.03-19.04.29:378][781]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE_Anim]
+[2026.12.03-19.04.29:427][781]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE_Anim_Auto4
+[2026.12.03-19.04.29:428][781]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/StableSwordOutwardSlash_UE_Anim_2F8E6FDD4A8D0D84391AF3B0669BEF5E.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/StableSwordOutwardSlash_UE_Anim_Auto4.uasset'
+[2026.12.03-19.04.29:435][781]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ProjectCrawler/Characters/Animations/Imported/SwordAndShieldSlash_UE] ([1] browsable assets)...
+[2026.12.03-19.04.29:449][781]OBJ SavePackage:     Rendered thumbnail for [SkeletalMesh /Game/ProjectCrawler/Characters/Animations/Imported/SwordAndShieldSlash_UE.SwordAndShieldSlash_UE]
+[2026.12.03-19.04.29:449][781]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Characters/Animations/Imported/SwordAndShieldSlash_UE]
+[2026.12.03-19.04.29:597][781]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/SwordAndShieldSlash_UE_Auto4
+[2026.12.03-19.04.29:597][781]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/SwordAndShieldSlash_UE_Auto4A094EB074E9A0CFA39AE38AE3049B558.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/Autosaves/Game/ProjectCrawler/Characters/Animations/Imported/SwordAndShieldSlash_UE_Auto4.uasset'
+[2026.12.03-19.04.29:602][781]LogFileHelpers: Auto-saving content packages took 0.825
+[2026.12.03-19.05.29:984][963]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12386.045898
+[2026.12.03-19.05.30:983][966]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-19.05.30:983][966]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12386.711914, Update Interval: 346.420471
