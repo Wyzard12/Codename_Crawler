@@ -5653,3 +5653,354 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.04-15.00.50:720][530]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
 [2026.12.04-15.00.50:720][530]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.04-15.00.50:720][530]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.04-15.02.37:245][879]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2456.791504
+[2026.12.04-15.02.37:444][891]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.02.37:444][891]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2456.977051, Update Interval: 321.885437
+[2026.12.04-15.02.50:099][634]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.04-15.02.50:123][634]LogFileHelpers: Saving Package: /Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter
+[2026.12.04-15.02.50:123][634]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter] ([2] browsable assets)...
+[2026.12.04-15.02.50:123][634]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter]
+[2026.12.04-15.02.50:165][634]LogSavePackage: Moving output files for package: /Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter
+[2026.12.04-15.02.50:166][634]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/BP_SideScrollingCharacter09058E924C40486A2F6E75A3B7E15B87.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Content/ProjectCrawler/Gameplay/BP_SideScrollingCharacter.uasset'
+[2026.12.04-15.02.50:177][634]LogFileHelpers: InternalPromptForCheckoutAndSave took 78.674 ms (total: 3.01 sec)
+[2026.12.04-15.02.50:219][634]LogContentValidation: Enabled validators:
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.04-15.02.50:219][634]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.04-15.02.50:219][634]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.04-15.02.50:219][634]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.04-15.02.50:219][634]AssetCheck: /Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter Validating asset
+[2026.12.04-15.02.50:219][634]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.04-15.02.50:219][634]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.04-15.02.52:971][798]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.04-15.02.52:998][798]LogFileHelpers: Saving Package: /Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter
+[2026.12.04-15.02.52:999][798]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter] ([2] browsable assets)...
+[2026.12.04-15.02.53:103][798]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter.BP_SideScrollingCharacter]
+[2026.12.04-15.02.53:103][798]OBJ SavePackage: Finished generating thumbnails for package [/Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter]
+[2026.12.04-15.02.53:142][798]LogSavePackage: Moving output files for package: /Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter
+[2026.12.04-15.02.53:142][798]LogSavePackage: Moving '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Saved/BP_SideScrollingCharacter3145C1BA4CD87E40D3EC2F86A34CB639.tmp' to '../../../../../../Users/Bon/Documents/Github/Codename_Crawler/CodenameCrawler/Content/ProjectCrawler/Gameplay/BP_SideScrollingCharacter.uasset'
+[2026.12.04-15.02.53:153][798]LogFileHelpers: InternalPromptForCheckoutAndSave took 183.008 ms (total: 3.20 sec)
+[2026.12.04-15.02.53:180][798]LogContentValidation: Enabled validators:
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.04-15.02.53:180][798]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.04-15.02.53:180][798]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.04-15.02.53:180][798]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.04-15.02.53:180][798]AssetCheck: /Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter Validating asset
+[2026.12.04-15.02.53:180][798]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.04-15.02.53:180][798]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.04-15.02.53:180][798]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.04-15.02.53:180][798]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.04-15.02.53:182][798]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.04-15.02.53:182][798]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.04-15.02.53:182][798]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.04-15.02.53:182][798]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.04-15.02.53:182][798]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.04-15.02.53:182][798]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.04-15.03.00:471][235]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.04-15.03.00:480][235]LogContentBundle: [Lvl_SideScrolling(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.04-15.03.00:480][235]LogWorldPartition: Display: GenerateStreaming for 'Lvl_SideScrolling' started...
+[2026.12.04-15.03.00:481][235]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 0, SnapNonAlignedGridLevelsToLowerLevels = 0, PlaceSmallActorsUsingLocation = 1, PlacePartitionActorsUsingLocation = 1
+[2026.12.04-15.03.00:481][235]LogWorldPartition: Display: GenerateStreaming for 'Lvl_SideScrolling' took 1.103 ms (total: 21.101 ms)
+[2026.12.04-15.03.00:481][235]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.04-15.03.00:481][235]LogBlueprint: Compiling Blueprint '/Game/ProjectCrawler/Gameplay/BP_SideScrollingCharacter.BP_SideScrollingCharacter'
+[2026.12.04-15.03.00:485][235]LogPlayLevel: [PlayLevel] Compiling ABP_Manny_SideScroller before play...
+[2026.12.04-15.03.00:491][235]LogPlayLevel: [PlayLevel]   Compiling BP_SideScrollingCharacter as a dependent...
+[2026.12.04-15.03.00:698][235]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2026.12.04-15.03.00:702][235]LogPlayLevel: PlayLevel: Blueprint regeneration took 221 ms (2 blueprints)
+[2026.12.04-15.03.00:702][235]LogPlayLevel: Display: Creating online subsystem for client :Context_43
+[2026.12.04-15.03.00:705][235]LogOnline: OSS: Created online subsystem instance for: :Context_43
+[2026.12.04-15.03.00:870][236]LogPlayLevel: Creating play world package: /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling
+[2026.12.04-15.03.00:884][236]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.04-15.03.00:886][236]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.074 ms (total: 51.322 ms)
+[2026.12.04-15.03.00:886][236]LogPlayLevel: PIE: StaticDuplicateObject took: (0.015947s)
+[2026.12.04-15.03.00:886][236]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ProjectCrawler/Levels/Lvl_SideScrolling.Lvl_SideScrolling to /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling (0.016007s)
+[2026.12.04-15.03.00:923][236]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2026.12.04-15.03.00:926][236]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_SideScrolling
+[2026.12.04-15.03.00:929][236]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_SideScrolling)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.04-15.03.00:929][236]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.04-15.03.00:929][236]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.04-15.03.00:929][236]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.04-15.03.00:932][236]LogWorldPartition: Display: WorldPartition initialize took 3.469 ms (total: 603.860 ms)
+[2026.12.04-15.03.00:932][236]LogPlayLevel: PIE: World Init took: (0.005636s)
+[2026.12.04-15.03.00:932][236]LogAudio: Display: Creating Audio Device:                 Id: 25, Scope: Unique, Realtime: True
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.04-15.03.00:932][236]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.04-15.03.00:932][236]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.04-15.03.00:932][236]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.04-15.03.00:932][236]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.04-15.03.00:932][236]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.04-15.03.00:933][236]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.04-15.03.00:940][236]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (ULT WEAR)'
+[2026.12.04-15.03.00:940][236]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (AMD Audio Device)'
+[2026.12.04-15.03.00:943][236]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (ULT WEAR)'
+[2026.12.04-15.03.00:943][236]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (AMD Audio Device)'
+[2026.12.04-15.03.00:945][236]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (ULT WEAR)'
+[2026.12.04-15.03.00:946][236]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Headset (ULT WEAR)'
+[2026.12.04-15.03.00:950][236]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.04-15.03.00:950][236]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.04-15.03.00:950][236]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.04-15.03.00:950][236]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.04-15.03.00:953][236]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.04-15.03.00:954][236]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.04-15.03.00:954][236]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.04-15.03.00:954][236]LogAudioMixer: Display: Using Audio Hardware Device Headphones (ULT WEAR)
+[2026.12.04-15.03.00:954][236]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.04-15.03.00:954][236]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.04-15.03.00:954][236]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.04-15.03.00:954][236]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=25
+[2026.12.04-15.03.00:956][236]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=25
+[2026.12.04-15.03.00:958][236]LogInit: FAudioDevice initialized with ID 25.
+[2026.12.04-15.03.00:958][236]LogAudio: Display: Audio Device (ID: 25) registered with world 'Lvl_SideScrolling'.
+[2026.12.04-15.03.00:958][236]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 25
+[2026.12.04-15.03.00:982][236]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.04-15.03.00:982][236]LogLoad: Game class is 'BP_SideScrollingGameMode_C'
+[2026.12.04-15.03.00:986][236]LogWorld: Bringing World /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling up for play (max tick rate 60) at 2026.12.04-16.03.00
+[2026.12.04-15.03.00:987][236]LogWorld: Bringing up level for play took: 0.005325
+[2026.12.04-15.03.00:988][236]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.04-15.03.00:992][236]LogChaos: RegisterAsyncPhysicsTickActor BP_SimpleMovingPlatform_C_0 @ 0x2632f056e00
+[2026.12.04-15.03.01:002][236]PIE: Server logged in
+[2026.12.04-15.03.01:008][236]PIE: Play in editor total start time 0,528 seconds.
+[2026.12.04-15.03.01:104][237]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.04-15.03.11:421][835]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.04-15.03.11:421][835]LogWorld: BeginTearingDown for /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling
+[2026.12.04-15.03.11:421][835]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.04-15.03.11:423][835]LogSlate: Window 'CodenameCrawler Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.04-15.03.11:431][835]LogWorld: UWorld::CleanupWorld for Lvl_SideScrolling, bSessionEnded=true, bCleanupResources=true
+[2026.12.04-15.03.11:432][835]LogChaos: UnregisterAsyncPhysicsTickActor BP_SimpleMovingPlatform_C_0 @ 0x2632f056e00
+[2026.12.04-15.03.11:433][835]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.04-15.03.11:433][835]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling
+[2026.12.04-15.03.11:434][835]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.04-15.03.11:442][835]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.04-15.03.11:487][835]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.04-15.03.11:488][835]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 25
+[2026.12.04-15.03.11:489][835]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=25, StreamState=4
+[2026.12.04-15.03.11:496][835]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.04-15.03.11:503][835]LogUObjectHash: Compacting FUObjectHashTables data took   1.56ms
+[2026.12.04-15.03.11:537][836]LogPlayLevel: Display: Destroying online subsystem :Context_43
+[2026.12.04-15.05.07:727][272]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FD1ECFF5439D87186A9DE9ABD23FF7FE (145.101.201.224:61105)
+[2026.12.04-15.07.58:628][785]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node FBF9BCEC4E52B32BC702CF942D20DAC9 (145.101.216.100:53203)
+[2026.12.04-15.08.38:750][905]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2818.297607
+[2026.12.04-15.08.39:749][908]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.08.39:749][908]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2818.964111, Update Interval: 310.267029
+[2026.12.04-15.10.10:219][189]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node BA342AA0411A1EB0AD1B76810E08CC7C (145.101.200.67:63717)
+[2026.12.04-15.14.25:544][954]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3167.967529
+[2026.12.04-15.14.26:543][957]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.14.26:543][957]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3168.633789, Update Interval: 308.080688
+[2026.12.04-15.18.50:687][750]LogAudioMixerWasapi: Warning: FWasapiDefaultRenderStream: device lost in GetCurrentPadding (HRESULT=0x88890004). Requesting swap.
+[2026.12.04-15.18.50:687][750]LogAudioMixerWasapi: Warning: FWasapiDefaultRenderStream: device lost in GetCurrentPadding (HRESULT=0x88890004). Requesting swap.
+[2026.12.04-15.18.50:690][750]LogAudioMixerWasapi: Warning: FWasapiDefaultRenderStream: device lost in GetCurrentPadding (HRESULT=0x88890004). Requesting swap.
+[2026.12.04-15.18.50:709][750]LogAudioMixer: Display: FAudioMixerWasapi: Changing default audio render device to new device: Role=Console, DeviceName=Speakers (Realtek(R) Audio), InstanceID=1
+[2026.12.04-15.18.50:709][750]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{30219bfd-34be-4f5f-952c-4f514a210baf}', because: 'FAudioMixerWasapi::OnDefaultRenderDeviceChanged', force=1
+[2026.12.04-15.18.50:711][750]LogAudioMixer: Display: FAudioMixerWasapi: Changing default audio render device to new device: Role=Console, DeviceName=Speakers (Realtek(R) Audio), InstanceID=2
+[2026.12.04-15.18.50:711][750]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{30219bfd-34be-4f5f-952c-4f514a210baf}', because: 'FAudioMixerWasapi::OnDefaultRenderDeviceChanged', force=1
+[2026.12.04-15.18.50:712][750]LogAudioMixer: Display: FAudioMixerWasapi: Changing default audio render device to new device: Role=Console, DeviceName=Speakers (Realtek(R) Audio), InstanceID=3
+[2026.12.04-15.18.50:712][750]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{30219bfd-34be-4f5f-952c-4f514a210baf}', because: 'FAudioMixerWasapi::OnDefaultRenderDeviceChanged', force=1
+[2026.12.04-15.18.50:716][750]LogAudioMixer: Display: FAudioMixerWasapi: Changing default audio render device to new device: Role=Communications, DeviceName=G27Q (NVIDIA High Definition Audio), InstanceID=1
+[2026.12.04-15.18.50:716][750]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}', because: 'FAudioMixerWasapi::OnDefaultRenderDeviceChanged', force=1
+[2026.12.04-15.18.50:716][750]LogAudioMixer: Display: FAudioMixerWasapi::InitDeviceSwapContextInternal - DeviceSwapContext in-flight, cancelling and starting a new swap.
+[2026.12.04-15.18.50:717][750]LogAudioMixer: Display: FAudioMixerWasapi: Changing default audio render device to new device: Role=Communications, DeviceName=G27Q (NVIDIA High Definition Audio), InstanceID=2
+[2026.12.04-15.18.50:717][750]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}', because: 'FAudioMixerWasapi::OnDefaultRenderDeviceChanged', force=1
+[2026.12.04-15.18.50:717][750]LogAudioMixer: Display: FAudioMixerWasapi::InitDeviceSwapContextInternal - DeviceSwapContext in-flight, cancelling and starting a new swap.
+[2026.12.04-15.18.50:718][750]LogAudioMixer: Display: FAudioMixerWasapi: Changing default audio render device to new device: Role=Communications, DeviceName=G27Q (NVIDIA High Definition Audio), InstanceID=3
+[2026.12.04-15.18.50:718][750]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}', because: 'FAudioMixerWasapi::OnDefaultRenderDeviceChanged', force=1
+[2026.12.04-15.18.50:718][750]LogAudioMixer: Display: FAudioMixerWasapi::InitDeviceSwapContextInternal - DeviceSwapContext in-flight, cancelling and starting a new swap.
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::PreDeviceSwap - Starting swap to [{0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}]
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - Start. Because=FAudioMixerWasapi::OnDefaultRenderDeviceChanged
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::PreDeviceSwap - Starting swap to [{0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}]
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::PreDeviceSwap - Starting swap to [{0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}]
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - Start. Because=FAudioMixerWasapi::OnDefaultRenderDeviceChanged
+[2026.12.04-15.18.50:871][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - Start. Because=FAudioMixerWasapi::OnDefaultRenderDeviceChanged
+[2026.12.04-15.18.50:874][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully shut down previous device manager
+[2026.12.04-15.18.50:875][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully shut down previous device manager
+[2026.12.04-15.18.50:876][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully shut down previous device manager
+[2026.12.04-15.18.50:912][750]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.04-15.18.50:912][750]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.04-15.18.50:912][750]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.04-15.18.50:927][750]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.04-15.18.50:927][750]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.04-15.18.50:928][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully completed device swap
+[2026.12.04-15.18.50:929][750]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.04-15.18.50:929][750]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.04-15.18.50:929][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully completed device swap
+[2026.12.04-15.18.50:930][750]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.04-15.18.50:930][750]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.04-15.18.50:932][750]LogAudioMixer: Display: FAudioMixerWasapi::PerformDeviceSwap - successfully completed device swap
+[2026.12.04-15.18.53:025][751]LogAudioMixer: Display: SignalStopGeneratingAudio() called, InstanceID=1
+[2026.12.04-15.18.53:025][751]LogAudioMixer: Display: SignalStopGeneratingAudio() called, InstanceID=2
+[2026.12.04-15.18.53:025][751]LogAudioMixer: Display: SignalStopGeneratingAudio() called, InstanceID=3
+[2026.12.04-15.18.53:357][752]LogAudioMixer: Display: FAudioMixerWasapi::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}, Name=G27Q (NVIDIA High Definition Audio)), Reason=FAudioMixerWasapi::OnDefaultRenderDeviceChanged, InstanceID=1, DurationMS=60.50
+[2026.12.04-15.18.53:357][752]LogAudioMixer: Display: FAudioMixerPlatformSwappable::ResumePlaybackOnNewDevice - resuming audio on new device: 'G27Q (NVIDIA High Definition Audio)'
+[2026.12.04-15.18.53:357][752]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.12.04-15.18.53:360][752]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.12.04-15.18.53:363][752]LogAudioMixer: Display: FAudioMixerWasapi::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}, Name=G27Q (NVIDIA High Definition Audio)), Reason=FAudioMixerWasapi::OnDefaultRenderDeviceChanged, InstanceID=2, DurationMS=57.12
+[2026.12.04-15.18.53:363][752]LogAudioMixer: Display: FAudioMixerPlatformSwappable::ResumePlaybackOnNewDevice - resuming audio on new device: 'G27Q (NVIDIA High Definition Audio)'
+[2026.12.04-15.18.53:363][752]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.04-15.18.53:366][752]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.04-15.18.53:370][752]LogAudioMixer: Display: FAudioMixerWasapi::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{bdeb476a-bb7c-48d6-9d6a-66682b5a7301}, Name=G27Q (NVIDIA High Definition Audio)), Reason=FAudioMixerWasapi::OnDefaultRenderDeviceChanged, InstanceID=3, DurationMS=58.70
+[2026.12.04-15.18.53:370][752]LogAudioMixer: Display: FAudioMixerPlatformSwappable::ResumePlaybackOnNewDevice - resuming audio on new device: 'G27Q (NVIDIA High Definition Audio)'
+[2026.12.04-15.18.53:370][752]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.12.04-15.18.53:373][752]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.12.04-15.20.26:033][ 30]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3528.453857
+[2026.12.04-15.20.27:034][ 33]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.20.27:034][ 33]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3529.121582, Update Interval: 343.650024
+[2026.12.04-15.21.04:057][145]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 7CBB108845DBCE61D16B5C8ECF8959A0 (145.101.194.225:51756)
+[2026.12.04-15.21.29:460][221]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B5A63F8A4D411C3067B53A8CB2B68EF6 (145.101.241.247:51164)
+[2026.12.04-15.21.33:656][233]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4F846DA7405742FC5A0BDC8A1296123E (145.101.212.91:62100)
+[2026.12.04-15.21.33:968][234]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 637200094B6F297235A8679E0A1E57A3 (145.101.212.91:61876)
+[2026.12.04-15.23.38:071][607]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0C7047D240269936C9D2999C9A49D75D (145.101.201.26:49706)
+[2026.12.04-15.24.41:579][797]LogDerivedDataCache: C:/Users/Bon/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:01:08.215 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 34710 files in 36232 folders with total size 2307 MiB.
+[2026.12.04-15.25.22:408][ 11]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.04-15.25.22:416][ 11]LogContentBundle: [Lvl_SideScrolling(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.04-15.25.22:416][ 11]LogWorldPartition: Display: GenerateStreaming for 'Lvl_SideScrolling' started...
+[2026.12.04-15.25.22:417][ 11]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 0, SnapNonAlignedGridLevelsToLowerLevels = 0, PlaceSmallActorsUsingLocation = 1, PlacePartitionActorsUsingLocation = 1
+[2026.12.04-15.25.22:417][ 11]LogWorldPartition: Display: GenerateStreaming for 'Lvl_SideScrolling' took 926 us (total: 22.027 ms)
+[2026.12.04-15.25.22:417][ 11]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.04-15.25.22:417][ 11]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.04-15.25.22:417][ 11]LogPlayLevel: Display: Creating online subsystem for client :Context_44
+[2026.12.04-15.25.22:420][ 11]LogOnline: OSS: Created online subsystem instance for: :Context_44
+[2026.12.04-15.25.22:450][ 12]LogPlayLevel: Creating play world package: /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling
+[2026.12.04-15.25.22:465][ 12]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.04-15.25.22:467][ 12]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.378 ms (total: 53.701 ms)
+[2026.12.04-15.25.22:467][ 12]LogPlayLevel: PIE: StaticDuplicateObject took: (0.017782s)
+[2026.12.04-15.25.22:467][ 12]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ProjectCrawler/Levels/Lvl_SideScrolling.Lvl_SideScrolling to /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling (0.017847s)
+[2026.12.04-15.25.22:510][ 12]LogUObjectHash: Compacting FUObjectHashTables data took   1.62ms
+[2026.12.04-15.25.22:514][ 12]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_SideScrolling
+[2026.12.04-15.25.22:516][ 12]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_SideScrolling)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.04-15.25.22:516][ 12]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.04-15.25.22:516][ 12]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.04-15.25.22:516][ 12]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.04-15.25.22:519][ 12]LogWorldPartition: Display: WorldPartition initialize took 2.799 ms (total: 606.660 ms)
+[2026.12.04-15.25.22:519][ 12]LogPlayLevel: PIE: World Init took: (0.004967s)
+[2026.12.04-15.25.22:519][ 12]LogAudio: Display: Creating Audio Device:                 Id: 26, Scope: Unique, Realtime: True
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.04-15.25.22:519][ 12]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.04-15.25.22:519][ 12]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.04-15.25.22:519][ 12]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.04-15.25.22:519][ 12]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.04-15.25.22:519][ 12]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.04-15.25.22:519][ 12]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.04-15.25.22:526][ 12]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (Realtek(R) Audio)'
+[2026.12.04-15.25.22:526][ 12]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (AMD Audio Device)'
+[2026.12.04-15.25.22:528][ 12]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (Realtek(R) Audio)'
+[2026.12.04-15.25.22:528][ 12]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (AMD Audio Device)'
+[2026.12.04-15.25.22:530][ 12]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='G27Q (NVIDIA High Definition Audio)'
+[2026.12.04-15.25.22:530][ 12]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone Array (AMD Audio Device)'
+[2026.12.04-15.25.22:534][ 12]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.04-15.25.22:535][ 12]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.04-15.25.22:535][ 12]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.04-15.25.22:536][ 12]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.04-15.25.22:553][ 12]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.04-15.25.22:553][ 12]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.04-15.25.22:553][ 12]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.04-15.25.22:553][ 12]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.04-15.25.22:553][ 12]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.04-15.25.22:553][ 12]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.04-15.25.22:553][ 12]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.04-15.25.22:554][ 12]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=26
+[2026.12.04-15.25.22:556][ 12]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=26
+[2026.12.04-15.25.22:560][ 12]LogInit: FAudioDevice initialized with ID 26.
+[2026.12.04-15.25.22:560][ 12]LogAudio: Display: Audio Device (ID: 26) registered with world 'Lvl_SideScrolling'.
+[2026.12.04-15.25.22:560][ 12]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.04-15.25.22:560][ 12]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.04-15.25.22:565][ 12]LogLoad: Game class is 'BP_SideScrollingGameMode_C'
+[2026.12.04-15.25.22:569][ 12]LogWorld: Bringing World /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling up for play (max tick rate 60) at 2026.12.04-16.25.22
+[2026.12.04-15.25.22:570][ 12]LogWorld: Bringing up level for play took: 0.004655
+[2026.12.04-15.25.22:570][ 12]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.04-15.25.22:574][ 12]LogChaos: RegisterAsyncPhysicsTickActor BP_SimpleMovingPlatform_C_0 @ 0x2632cee2800
+[2026.12.04-15.25.22:574][ 12]PIE: Server logged in
+[2026.12.04-15.25.22:576][ 12]PIE: Play in editor total start time 0,16 seconds.
+[2026.12.04-15.25.22:624][ 13]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.04-15.26.47:755][102]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3910.186279
+[2026.12.04-15.26.47:939][113]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.26.47:939][113]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3910.354248, Update Interval: 350.542297
+[2026.12.04-15.27.44:160][415]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.04-15.27.44:160][415]LogWorld: BeginTearingDown for /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling
+[2026.12.04-15.27.44:160][415]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.04-15.27.44:161][415]LogWorld: UWorld::CleanupWorld for Lvl_SideScrolling, bSessionEnded=true, bCleanupResources=true
+[2026.12.04-15.27.44:163][415]LogChaos: UnregisterAsyncPhysicsTickActor BP_SimpleMovingPlatform_C_0 @ 0x2632cee2800
+[2026.12.04-15.27.44:165][415]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.04-15.27.44:165][415]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ProjectCrawler/Levels/UEDPIE_0_Lvl_SideScrolling.Lvl_SideScrolling
+[2026.12.04-15.27.44:168][415]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.04-15.27.44:186][415]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.04-15.27.44:266][415]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.04-15.27.44:268][415]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.04-15.27.44:269][415]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=26, StreamState=4
+[2026.12.04-15.27.44:283][415]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.04-15.27.44:319][415]LogUObjectHash: Compacting FUObjectHashTables data took   3.64ms
+[2026.12.04-15.27.44:458][416]LogPlayLevel: Display: Destroying online subsystem :Context_44
+[2026.12.04-15.27.44:689][417]Cmd: SELECT NONE
+[2026.12.04-15.31.24:427][150]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 0CDDF8A0459A02B556171AB49A7E2CBA (145.101.219.228:61226)
+[2026.12.04-15.31.25:344][152]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A262B6DD4AE8603971BB98860C9FB955 (145.101.243.6:60965)
+[2026.12.04-15.33.22:813][561]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4305.243652
+[2026.12.04-15.33.23:814][564]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.33.23:814][564]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4305.910156, Update Interval: 329.092682
+[2026.12.04-15.38.05:834][931]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 54293E0C4B6008066A1014BB61F3E0F7 (145.101.196.234:56205)
+[2026.12.04-15.39.31:437][187]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4673.863281
+[2026.12.04-15.39.32:437][190]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.39.32:437][190]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4674.528809, Update Interval: 324.075439
+[2026.12.04-15.39.35:958][201]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 54293E0C4B6008066A1014BB61F3E0F7 (145.101.196.234:56205)
+[2026.12.04-15.42.14:878][678]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 6E41B0BD472D0939ED7CFEB3FD0062EC (145.101.249.31:53227)
+[2026.12.04-15.43.37:443][926]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node CEFE58F141E1ED8720A911AD378DC564 (145.101.159.36:60898)
+[2026.12.04-15.44.19:817][ 53]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node CEFE58F141E1ED8720A911AD378DC564 (145.101.159.36:60898)
+[2026.12.04-15.44.53:714][154]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node B35937914A9616B68634F0B562525C92 (145.101.211.93:54949)
+[2026.12.04-15.44.54:220][156]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 32D535984B6E565397A29BB39B237D0B (145.101.211.93:54382)
+[2026.12.04-15.45.38:440][288]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5040.864258
+[2026.12.04-15.45.39:440][291]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.45.39:440][291]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5041.530273, Update Interval: 346.548645
+[2026.12.04-15.46.20:240][414]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node CEFE58F141E1ED8720A911AD378DC564 (145.101.159.36:60898)
+[2026.12.04-15.46.35:401][459]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node CEFE58F141E1ED8720A911AD378DC564 (145.101.159.36:60898)
+[2026.12.04-15.52.20:776][495]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5443.199219
+[2026.12.04-15.52.21:775][498]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.52.21:776][498]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5443.865234, Update Interval: 330.821259
+[2026.12.04-15.58.29:443][601]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5811.873047
+[2026.12.04-15.58.30:442][604]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-15.58.30:442][604]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5812.541016, Update Interval: 327.587524
+[2026.12.04-16.01.29:071][140]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 32D535984B6E565397A29BB39B237D0B (145.101.211.93:54382)
+[2026.12.04-16.02.49:665][382]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4F846DA7405742FC5A0BDC8A1296123E (145.101.212.91:62100)
+[2026.12.04-16.04.42:111][719]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6184.541016
+[2026.12.04-16.04.43:111][722]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.04-16.04.43:111][722]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6185.208496, Update Interval: 345.501282
+[2026.12.04-16.06.49:284][101]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A262B6DD4AE8603971BB98860C9FB955 (145.101.243.6:60965)
+[2026.12.04-16.07.23:795][205]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node A262B6DD4AE8603971BB98860C9FB955 (145.101.243.6:60965)
+[2026.12.04-16.07.43:663][264]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 3FC5E47B42C39A3605D846AD3C8C4D1D (145.101.192.50:49215)
+[2026.12.04-16.08.59:236][491]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node E213563E498DEB80DCD5349EBF07272B (145.101.205.157:58648)
