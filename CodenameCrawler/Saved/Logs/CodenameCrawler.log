@@ -9578,3 +9578,170 @@ LogConfig: CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:32768]] deferred - d
 [2026.12.03-19.05.29:984][963]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12386.045898
 [2026.12.03-19.05.30:983][966]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.03-19.05.30:983][966]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12386.711914, Update Interval: 346.420471
+[2026.12.03-19.12.12:170][389]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12788.222656
+[2026.12.03-19.12.13:170][392]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-19.12.13:170][392]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12788.889648, Update Interval: 326.212341
+[2026.12.03-19.13.20:983][596]LogD3D12RHI: Error: D3DDevice->CreateHeap(&Desc, IID_PPV_ARGS(&D3DHeap)) failed 
+ at D:\build\++UE5\Sync\Engine\Source\Runtime\D3D12RHI\Private\D3D12TransientResourceAllocator.cpp:64 
+ with error E_OUTOFMEMORY
+
+[2026.12.03-19.13.20:987][596]LogD3D12RHI: Display: D3D12 CreateCommittedResource failed with params:
+	Heap Type: 1
+	Heap Flags: 6144
+	Resource Dimension: 3
+	Resource Width: 8192
+	Resource Height: 192
+	Array Size: 1
+	Mip Levels: 7
+	Format: 28
+	Resource Flags: 4
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     61 = 524288 KB (2D[2] 16384x4096 PF_R32_UINT UAV) Shadow.Virtual.PhysicalPagePool
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     62 = 87424 KB (2D[1] 8192x2048 PF_R32_FLOAT UAV) Shadow.Virtual.HZBPhysicalPagePool
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     29 = 79744 KB (2D[4] 2848x1680 PF_FloatR11G11B10 UAV) TSR.History.Color
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     28 = 73984 KB (2D 4352x4352 PF_FloatR11G11B10 UAV) Lumen.RadianceCache.FinalRadianceAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     20 = 69120 KB (2D[4] 2880x1488 PF_FloatR11G11B10 UAV) TSR.History.Color
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     81 = 65536 KB (2D 4096x4096 PF_FloatR11G11B10 RT UAV) Lumen.Radiosity.SceneIndirectLighting
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     79 = 65536 KB (2D 4096x4096 PF_FloatR11G11B10 RT UAV) Lumen.SceneDirectLighting
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     80 = 65536 KB (2D 4096x4096 PF_FloatR11G11B10 RT UAV) Lumen.SceneFinalLighting
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     27 = 65536 KB (2D 4096x4096 PF_FloatR11G11B10 UAV) Lumen.RadianceCache.RadianceProbeAtlasTextureSource
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     71 = 65536 KB (2D 4096x4096 PF_FloatR11G11B10 UAV) Lumen.Radiosity.TraceRadianceAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:      3 = 65280 KB (2D 8160x8160 PF_BC5 sRGB UAV) VirtualTexture_Physical
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     75 = 32768 KB (2D 4096x4096 PF_G16 RT) Lumen.SceneDepth
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     26 = 32768 KB (2D 4096x4096 PF_R16_UINT UAV) Lumen.RadianceCache.DepthProbeAtlasTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     83 = 24512 KB (2D[4] 1360x1112 PF_FloatR11G11B10 UAV) TSR.History.Color
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     32 = 21504 KB (2D 2048x2048 PF_FloatR11G11B10 UAV) Lumen.RadianceCache.FinalRadianceAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     25 = 20160 KB (2D[4] 2848x1680 PF_R8 UAV) TSR.History.Metadata
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     19 = 19968 KB (2D 2848x1680 PF_R32_FLOAT RT) Composite.PrimitivesDepthHistory
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     64 = 19072 KB (2D[4] 1360x840 PF_A2B10G10R10 UAV) TSR.History.Guide
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     37 = 19072 KB (2D[4] 1360x840 PF_A2B10G10R10 UAV) TSR.History.Guide
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     35 = 19072 KB (2D[4] 1360x840 PF_A2B10G10R10 UAV) TSR.History.Guide
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     16 = 17280 KB (2D[4] 2880x1488 PF_R8 UAV) TSR.History.Metadata
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     77 = 16384 KB (2D 4096x4096 PF_BC5 UAV) Lumen.SceneNormal
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     78 = 16384 KB (2D 4096x4096 PF_BC6H UAV) Lumen.SceneEmissive
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     76 = 16384 KB (2D 4096x4096 PF_BC7 UAV) Lumen.SceneAlbedo
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    107 = 16384 KB (3D 1024x1024x16 PF_R8 UAV) GlobalDistanceField.PageAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     56 = 16384 KB (3D 1024x1024x16 PF_R8 UAV) GlobalDistanceField.PageAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    116 = 9536 KB (2D 1360x840 PF_FloatRGBA RT UAV) SceneColor
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    105 = 9536 KB (2D 1360x840 PF_FloatRGBA RT UAV) Subsurface.QualityHistoryState
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    127 = 9536 KB (2D 1360x840 PF_FloatRGBA RT UAV) Subsurface.QualityHistoryState
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     43 = 9536 KB (2D 1360x840 PF_FloatRGBA RT UAV) Subsurface.QualityHistoryState
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    140 = 9536 KB (2D 1360x840 PF_FloatRGBA RT UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     24 = 9536 KB (2D[1] 1360x840 PF_FloatRGBA UAV) Lumen.Reflections.SpecularAndSecondMoment
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     40 = 8896 KB (2D 8192x192 PF_R32_UINT UAV) Shadow.Virtual.PrevPageFlags
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     68 = 8192 KB (2D 1024x1024 PF_FloatRGBA UAV) Lumen.Radiosity.ProbeSHBlueAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     69 = 8192 KB (2D 1024x1024 PF_FloatRGBA UAV) Lumen.Radiosity.ProbeSHGreenAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     70 = 8192 KB (2D 1024x1024 PF_FloatRGBA UAV) Lumen.Radiosity.ProbeSHRedAtlas
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     34 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     39 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     18 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     84 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     92 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     57 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     72 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     87 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     90 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     73 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    113 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     54 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     49 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     85 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    106 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     94 = 8192 KB (3D 1024x1024x8 PF_G8 UAV) DistanceFields.DistanceFieldBrickTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    100 = 6336 KB (2D[4] 1360x1112 PF_R8 UAV) TSR.History.Metadata
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     14 = 6144 KB (2D 8192x192 PF_R32_UINT UAV) Shadow.Virtual.PageRequestFlags
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     41 = 6144 KB (2D 8192x192 PF_R32_UINT UAV) Shadow.Virtual.PrevPageTable
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    148 = 6144 KB (2D 8192x192 PF_R32_UINT UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     99 = 6080 KB (2D 1360x840 PF_DepthStencil) SceneDepthZ
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     15 = 5056 KB (2D 1440x840 PF_FloatR11G11B10 RT UAV) TSR.Output
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     21 = 4992 KB (2D 1424x840 PF_FloatR11G11B10 RT UAV) TSR.Output
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    114 = 4800 KB (2D 1360x840 PF_A2B10G10R10 UAV) StochasticLighting.NormalAndShadingInfoHistory
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    142 = 4800 KB (2D 1360x840 PF_A2B10G10R10 UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    101 = 4800 KB (2D 1360x840 PF_FloatR11G11B10 RT UAV) TSR.Output
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    115 = 4800 KB (2D 1360x840 PF_R32_FLOAT UAV) StochasticLighting.DepthHistory
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    141 = 4800 KB (2D 1360x840 PF_R32_FLOAT UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     98 = 4800 KB (2D[1] 1360x840 PF_FloatR11G11B10 UAV) Lumen.ScreenProbeGather.BackfaceDiffuseIndirect
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    103 = 4800 KB (2D[1] 1360x840 PF_FloatR11G11B10 UAV) Lumen.ScreenProbeGather.DiffuseIndirect
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     86 = 4800 KB (2D[1] 1360x840 PF_FloatR11G11B10 UAV) Lumen.ScreenProbeGather.RoughSpecularIndirect
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    144 = 4800 KB (2D[1] 1360x840 PF_FloatR11G11B10 UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    145 = 4800 KB (2D[1] 1360x840 PF_FloatR11G11B10 UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    143 = 4800 KB (2D[1] 1360x840 PF_FloatR11G11B10 UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     45 = 4800 KB (2D[1] 1360x840 PF_R32_UINT UAV) Lumen.ScreenProbeGather.ShortRangeAO
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    147 = 4800 KB (2D[1] 1360x840 PF_R32_UINT UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     74 = 4800 KB (2D[1] 1360x840 PF_R8G8B8A8 UAV) TSR.History.Moire
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     36 = 4800 KB (2D[1] 1360x840 PF_R8G8B8A8 UAV) TSR.History.Moire
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     33 = 4800 KB (2D[1] 1360x840 PF_R8G8B8A8 UAV) TSR.History.Moire
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     31 = 4096 KB (2D 1024x1024 PF_FloatR11G11B10 UAV) Lumen.RadianceCache.RadianceProbeAtlasTextureSource
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     93 = 2432 KB (2D 680x420 PF_FloatRGBA RT UAV) PerViewDistanceFieldBentNormalAO
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     42 = 2432 KB (2D 680x420 PF_FloatRGBA RT UAV) PerViewDistanceFieldBentNormalAO
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     89 = 2432 KB (2D 680x420 PF_FloatRGBA RT) VolumetricRenderTarget.Reconstruct
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     60 = 2432 KB (2D 680x420 PF_FloatRGBA RT) VolumetricRenderTarget.Reconstruct
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     63 = 2432 KB (2D 680x420 PF_FloatRGBA RT) VolumetricRenderTarget.Reconstruct
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    104 = 2432 KB (2D 680x420 PF_FloatRGBA RT) VolumetricRenderTarget.Reconstruct
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    102 = 2432 KB (2D 680x420 PF_FloatRGBA RT) VolumetricRenderTarget.ReconstructDepth
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     53 = 2432 KB (2D 680x420 PF_FloatRGBA RT) VolumetricRenderTarget.ReconstructDepth
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    132 = 2304 KB (3D 192x48x48 PF_R32_UINT UAV) Lumen.RadianceCache.RadianceProbeIndirectionTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    125 = 2304 KB (3D 192x48x48 PF_R32_UINT UAV) Lumen.RadianceCache.RadianceProbeIndirectionTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     30 = 2048 KB (2D 1024x1024 PF_R16_UINT UAV) Lumen.RadianceCache.DepthProbeAtlasTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    134 = 1728 KB (2D 680x632 PF_FloatR11G11B10 UAV) Lumen.ScreenProbeGather.ScreenProbeFilteredRadiance
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    123 = 1728 KB (2D 680x632 PF_FloatR11G11B10 UAV) Lumen.ScreenProbeGather.ScreenProbeFilteredRadiance
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     91 = 1408 KB (2D 1024x512 PF_R16F UAV) HZBFurthest
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    117 = 1408 KB (2D 1024x512 PF_R16F UAV) HZBFurthest
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    122 = 1408 KB (2D 1024x512 PF_R16F UAV) HZBFurthest
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    139 = 1408 KB (2D 1024x512 PF_R16F UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     23 = 1344 KB (2D 1424x840 PF_R8 RT) Final Luminance
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:      5 = 1344 KB (2D 1440x840 PF_R8 RT) Final Luminance
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     55 = 1280 KB (2D 1360x840 PF_R8 RT) Final Luminance
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     22 = 1280 KB (2D[1] 1360x840 PF_G8 UAV) Lumen.Reflections.NumFramesAccumulated
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     46 = 1280 KB (2D[1] 1360x840 PF_R8 UAV) Lumen.ScreenProbeGather.HistoryFastUpdateMode_NumFramesAccumulated
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    146 = 1280 KB (2D[1] 1360x840 PF_R8 UAV) UnknownTexture
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     95 = 704 KB (2D 512x512 PF_R16F UAV) HZBFurthest
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     88 = 640 KB (2D 340x210 PF_FloatRGBA RT UAV) VolumetricRenderTarget.SecondaryTracing
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     48 = 640 KB (2D 340x210 PF_FloatRGBA RT UAV) VolumetricRenderTarget.Tracing
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     96 = 640 KB (2D 340x210 PF_FloatRGBA RT UAV) VolumetricRenderTarget.TracingDepth
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     65 = 576 KB (Cube 128 PF_FloatR11G11B10 RT UAV) SkyLight.ConvolvedSkyRenderTarget0
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     67 = 576 KB (Cube 128 PF_FloatR11G11B10 RT UAV) SkyLight.ConvolvedSkyRenderTarget1
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     66 = 576 KB (Cube 128 PF_FloatR11G11B10 RT UAV) SkyRenderTarget
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     51 = 448 KB (3D 35x35x140 PF_R8 UAV) GlobalDistanceField.SDFMips
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    109 = 448 KB (3D 35x35x140 PF_R8 UAV) GlobalDistanceField.SDFMips
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     52 = 320 KB (3D 20x20x80 PF_R32_UINT UAV) GlobalDistanceField.PageTableCombined
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    108 = 320 KB (3D 20x20x80 PF_R32_UINT UAV) GlobalDistanceField.PageTableCombined
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    110 = 320 KB (3D 20x20x80 PF_R32_UINT UAV) GlobalDistanceFieldPageTableLayer
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:    111 = 320 KB (3D 20x20x80 PF_R32_UINT UAV) GlobalDistanceFieldPageTableLayer
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     50 = 320 KB (3D 20x20x80 PF_R32_UINT UAV) GlobalDistanceFieldPageTableLayer
+[2026.12.03-19.13.22:581][596]LogConsoleResponse:     47 = 320 KB (3D 20x20x80 PF_R32_UINT UAV) GlobalDistanceFieldPageTableLayer
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    118 = 320 KB (3D 43x27x26 PF_FloatRGBA UAV) Lumen.TranslucencyVolume.SHLightingNewHistory1
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    138 = 320 KB (3D 43x27x26 PF_FloatRGBA UAV) Lumen.TranslucencyVolume.SHLightingNewHistory1
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     82 = 256 KB (2D 512x512 PF_R8 RT UAV) Lumen.Radiosity.NumFramesAccumulatedAtlas
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    133 = 256 KB (3D 72x24x24 PF_R32_UINT UAV) Lumen.RadianceCache.RadianceProbeIndirectionTexture
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    124 = 256 KB (3D 72x24x24 PF_R32_UINT UAV) Lumen.RadianceCache.RadianceProbeIndirectionTexture
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:      4 = 192 KB (2D 256x256 PF_R16_UINT RT) VirtualTexture_PageTable
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    120 = 192 KB (2D 85x79 PF_A32B32G32R32F UAV) Lumen.ScreenProbeGather.ScreenProbeTranslatedWorldPosition
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    136 = 192 KB (2D 85x79 PF_A32B32G32R32F UAV) Lumen.ScreenProbeGather.ScreenProbeTranslatedWorldPosition
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    119 = 192 KB (3D 43x27x26 PF_FloatR11G11B10 UAV) Lumen.TranslucencyVolume.SHLightingNewHistory0
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    137 = 192 KB (3D 43x27x26 PF_FloatR11G11B10 UAV) Lumen.TranslucencyVolume.SHLightingNewHistory0
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    130 = 128 KB (2D 192x104 PF_FloatRGB UAV) SkyAtmosphere.RealTimeSkyCapViewLut
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    128 = 128 KB (2D 192x104 PF_FloatRGB UAV) SkyAtmosphere.RealTimeSkyCapViewLut
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    129 = 128 KB (2D 192x104 PF_FloatRGB UAV) SkyAtmosphere.SkyViewLut
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     13 = 128 KB (2D[1] 64x133 PF_FloatRGBA UAV) ToonProfileTexture
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     17 = 128 KB (3D 32x32x16 PF_FloatRGBA UAV) SkyAtmosphere.CameraAPVolume0
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    131 = 128 KB (3D 32x32x16 PF_FloatRGBA UAV) SkyAtmosphere.RealTimeSkyCapCamera360APLut
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    126 = 128 KB (3D 32x32x16 PF_FloatRGBA UAV) SkyAtmosphere.RealTimeSkyCapCamera360APLut
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     44 = 128 KB (3D 32x32x32 PF_A2B10G10R10 UAV) CombineLUTs
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    112 = 128 KB (3D 32x32x32 PF_A2B10G10R10 UAV) CombineLUTs
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     97 = 128 KB (3D 32x32x32 PF_A2B10G10R10 UAV) CombineLUTs
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     38 = 128 KB (3D 32x32x32 PF_A2B10G10R10 UAV) CombineLUTs
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:      7 = 128 KB (3D 32x32x32 PF_G16R16) Shading.GGXTransmissionEnergy
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     58 = 64 KB (2D 256x64 PF_FloatRGB UAV) SkyAtmosphere.TransmittanceLut
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:      1 = 64 KB (3D 1x1x1 PF_B8G8R8A8 RT) HairLUT0
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     11 = 36 KB (2D 66x64 PF_A16B16G16R16) SSProfiles
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    135 = 36 KB (2D 85x79 PF_R32_UINT UAV) Lumen.ScreenProbeGather.ScreenProbeSceneDepth
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:    121 = 36 KB (2D 85x79 PF_R32_UINT UAV) Lumen.ScreenProbeGather.ScreenProbeSceneDepth
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     12 = 32 KB (2D[2] 64x64 PF_FloatR11G11B10 UAV) SpecularProfileTexture
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     10 = 8 KB (2D 32x32 PF_A16B16G16R16) Shading.GGXMaxSpecEnergyTexture
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:      2 = 8 KB (2D 768x8 PF_R8) AsciiTexture
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:     59 = 4 KB (2D 32x32 PF_FloatRGB UAV) SkyAtmosphere.MultiScatteredLuminanceLut
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:      9 = 4 KB (2D 32x32 PF_G16) Shading.DiffuseEnergy
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:      6 = 4 KB (2D 32x32 PF_G16R16) Shading.GGXReflectionEnergy
+[2026.12.03-19.13.22:583][596]LogConsoleResponse:      8 = 4 KB (2D 32x32 PF_G16R16) Shading.SheenEnergy
+[2026.12.03-19.13.22:583][596]LogConsoleResponse: 
+[2026.12.03-19.13.30:305][596]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node DCAFE8974B5E6FC1674D4F85FF89E22B (127.0.0.1:60069)
